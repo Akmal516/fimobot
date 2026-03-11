@@ -1,0 +1,57 @@
+{
+  "sessions": [
+    {
+      "id": "8159238330:8159238330",
+      "data": {
+        "cart": [],
+        "favorites": [
+          {
+            "id": "ek4",
+            "name": "👕 Koylak 4",
+            "price": 220000,
+            "image": "https://images.iimg.live/images/vibrant-scene-3736.webp"
+          },
+          {
+            "id": "ek3",
+            "name": "👕 Koylak 3",
+            "price": 180000,
+            "image": "https://images.iimg.live/images/perfect-memory-1371.webp"
+          }
+        ],
+        "discountQuiz": {
+          "active": true,
+          "questionIndex": 2,
+          "correctAnswers": 1
+        },
+        "waitingForPromo": false,
+        "activePromo": null,
+        "discount": 0,
+        "searching": false
+      }
+    },
+    {
+      "id": "6057559592:6057559592",
+      "data": {
+        "cart": [],
+        "favorites": [],
+        "discountQuiz": {
+          "active": false,
+          "questionIndex": 0,
+          "correctAnswers": 0
+        }
+      }
+    },
+    {
+      "id": "7791793584:7791793584",
+      "data": {
+        "cart": [],
+        "favorites": [],
+        "discountQuiz": {
+          "active": false,
+          "questionIndex": 0,
+          "correctAnswers": 0
+        }
+      }
+    }
+  ]
+}
