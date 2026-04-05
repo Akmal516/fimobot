@@ -19,9 +19,9 @@
           }
         ],
         "discountQuiz": {
-          "active": true,
-          "questionIndex": 2,
-          "correctAnswers": 1
+          "active": false,
+          "questionIndex": 10,
+          "correctAnswers": 0
         },
         "waitingForPromo": false,
         "activePromo": null,
@@ -47,10 +47,12 @@
         "cart": [],
         "favorites": [],
         "discountQuiz": {
-          "active": false,
+          "active": true,
           "questionIndex": 0,
           "correctAnswers": 0
-        }
+        },
+        "discount": 0,
+        "activePromo": null
       }
     }
   ]
